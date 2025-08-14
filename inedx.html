@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Contador de Truco</title>
+    <link rel="stylesheet" href="estiloo.css">
+</head>
+<body>
+    <h1>Contador de Truco</h1>
+    <div class="teams-names">
+        <div>
+            <input type="text" id="team1player1" placeholder="Equipe 1 - Jogador 1">
+            <input type="text" id="team1player2" placeholder="Equipe 1 - Jogador 2">
+        </div>
+        <span class="versus">VS</span>
+        <div>
+            <input type="text" id="team2player1" placeholder="Equipe 2 - Jogador 1">
+            <input type="text" id="team2player2" placeholder="Equipe 2 - Jogador 2">
+        </div>
+    </div>
+
+    <div class="truco-section">
+        <label>Valor do Truco:</label>
+        <button class="truco-btn" onclick="setTrucoValue(3)">Truco (3)</button>
+        <button class="truco-btn" onclick="setTrucoValue(6)">Seis (6)</button>
+        <button class="truco-btn" onclick="setTrucoValue(9)">Nove (9)</button>
+        <button class="truco-btn" onclick="setTrucoValue(12)">Doze (12)</button>
+        <span id="truco-value-label">(Valor atual: 1)</span>
+    </div>
+
+    <div class="container">
+        <div class="team" id="team1">
+            <h2 id="team1name">Equipe 1</h2>
+            <span id="score1">0</span>
+            <div class="buttons">
+                <button onclick="changeScore(1, trucoValue)">+ Truco</button>
+                <button onclick="changeScore(1, 1)">+1</button>
+                <button onclick="resetScore(1)">Resetar</button>
+            </div>
+        </div>
+        <div class="team" id="team2">
+            <h2 id="team2name">Equipe 2</h2>
+            <span id="score2">0</span>
+            <div class="buttons">
+                <button onclick="changeScore(2, trucoValue)">+ Truco</button>
+                <button onclick="changeScore(2, 1)">+1</button>
+                <button onclick="resetScore(2)">Resetar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js.js"></script>
+</body>
+</html>
